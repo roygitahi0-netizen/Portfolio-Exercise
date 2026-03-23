@@ -1,0 +1,47 @@
+*{
+    min-height: fit-content;
+}
+.hero{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    gap:30px;
+}
+.text{
+    flex: 1;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+.image{
+    flex:1;
+    display: flex;
+    justify-content: center;
+}
+*[class=dev-img]{
+    width: 100%;
+    max-width: 800px;
+    border-radius:10px ;
+}
+*[class=About]{
+    flex:1 1 auto;
+    padding:1em;
+}  
+*[class=projects]{
+    flex:1 1 auto;
+    padding:1em;
+}
+*[class=contact]{
+    flex:1 1 auto;
+    padding:1em;
+
+}
+@media only screen and (max-width: 760px) {
+    *[class=dev-img]{
+        flex:1 1 100%;
+        max-width: 100%;
+    }
+    
+    
+}
